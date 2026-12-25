@@ -1,0 +1,7 @@
+include *.md LICENSE pyproject.toml CITATION.cff workbench.py
+recursive-include docs *.svg *.png
+recursive-include examples *.csv *.py *.ipynb
+recursive-include tests *.py
+recursive-include requirements *.txt
+graft workbench
+global-exclude __pycache__ *.py[cod] .DS_Store

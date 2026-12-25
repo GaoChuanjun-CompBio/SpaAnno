@@ -1,0 +1,1 @@
+{"spots":1675,"cells":480,"shared":215,"types":{"L2/3 IT":80,"L4 IT":80,"L5 IT":80,"L6 CT":80,"Oligodendrocyte":80,"Astrocyte":80},"sections":1,"spatial":true,"genes":[],"warnings":["Cell2location 每点预期细胞数设为 17。运行前请确认适合本切片。"],"backend":"cpu","backend_options":{"cpu":true,"cuda":false,"directml":false},"effective_non_target":215}

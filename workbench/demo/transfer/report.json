@@ -1,0 +1,1 @@
+{"spots":320,"cells":3888,"shared":72,"types":{"Type B":996,"Type A":990,"Type C":967,"Type D":935},"sections":1,"spatial":true,"genes":[],"warnings":[],"backend":"cpu","backend_options":{"cpu":true,"cuda":false,"directml":false},"effective_non_target":72}

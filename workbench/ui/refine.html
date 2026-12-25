@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SpaAnno · 校正已有预测</title><link rel="icon" href="/ui/icon.svg"><link rel="stylesheet" href="/ui/refine.css"></head>
+<body>
+<header><div class="bar"><a href="/"><img src="/ui/icon.svg" alt="">SpaAnno</a><span class="path" id="path"></span><span class="space"></span><span id="local"></span><button id="lang"></button></div></header>
+<main>
+<div class="title"><div><h1 id="title"></h1><p id="lead"></p></div><button id="sample"></button></div>
+<div class="layout">
+<aside><h2 id="inputs"></h2>
+<label id="drop" for="files"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 7V5Q3 3 5 3H10L13 6H19Q21 6 21 8V18Q21 20 19 20H5Q3 20 3 18Z M12 10v7m-3-4 3-3 3 3"/></svg><strong id="choose"></strong><small id="drophelp"></small></label>
+<input id="files" type="file" accept=".csv" multiple hidden>
+<div id="check"></div>
+<button class="primary" id="go" disabled></button><p id="notice" role="status"></p>
+<details id="format"><summary id="guide"></summary><div id="help"></div></details>
+</aside>
+<section id="work" aria-live="polite">
+<div id="intro"><img src="/ui/icon.svg" alt=""><h2 id="start"></h2><p id="about"></p><button id="startdemo"></button></div>
+<div id="results" hidden>
+<div class="row"><h2 id="caption"></h2><span class="tag" id="demo"></span><span class="space"></span><button id="example"></button></div>
+<div class="row choices"><label><span id="lbls"></span><select id="section"></select></label><label><span id="lblg"></span><select id="gene"></select></label><span class="space"></span><span id="count"></span></div>
+<div class="maps">
+<div><h3 id="before"></h3><canvas id="a" width="700" height="610"></canvas></div>
+<div><h3 id="after"></h3><canvas id="b" width="700" height="610"></canvas></div>
+<div><h3 id="delta"></h3><canvas id="c" width="700" height="610"></canvas></div>
+<div class="scale" id="seq"><span>0</span><i></i><span id="upper"></span></div>
+<div class="scale" id="div"><span id="low"></span><i></i><span id="high"></span></div>
+</div>
+<p id="key"></p><output id="tip"></output>
+<div class="row foot"><button class="primary" id="download"></button><button id="save"></button><button id="replay"></button></div>
+<small id="privacy"></small></div>
+</section></div></main><script src="/ui/refine.js"></script></body></html>

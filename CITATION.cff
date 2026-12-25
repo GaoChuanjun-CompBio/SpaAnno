@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Cite SpaAnno with its version. If you use the archived data or protocols, also cite the dataset below."
+title: "SpaAnno"
+type: software
+authors:
+  - name: "SpaAnno contributors"
+license: MIT
+version: "1.0.0"
+repository-code: "https://github.com/GaoChuanjun-CompBio/SpaAnno"
+keywords:
+  - spatial transcriptomics
+  - cell-type deconvolution
+  - gene expression reconstruction
+references:
+  - type: dataset
+    title: "SpaAnno reproducibility archive"
+    authors:
+      - name: "SpaAnno contributors"
+    doi: "10.5281/zenodo.25403710"
+    url: "https://doi.org/10.5281/zenodo.25403710"

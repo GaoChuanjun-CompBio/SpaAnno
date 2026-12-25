@@ -1,0 +1,33 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Local demo & test outputs
+/demo/
+/report*.json
+
+# Local runs, example exports, and editors
+/example_input/
+/example_result/
+/result_from_python/
+/local/
+/my_runs/
+.venv-*/
+.DS_Store
+.vscode/
+.idea/
+/optional/
+.ipynb_checkpoints/

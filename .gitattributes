@@ -1,0 +1,8 @@
+# Keep archived source and example inputs byte-identical on all platforms.
+* -text
+*.py diff=python
+*.png binary
+*.zip binary
+*.h5ad binary
+*.pdf binary
+*.whl binary

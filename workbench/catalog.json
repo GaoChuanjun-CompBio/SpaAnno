@@ -1,0 +1,337 @@
+[
+  {
+    "id": "SpaAnno",
+    "name": "SpaAnno",
+    "tasks": [
+      "annotate",
+      "transfer",
+      "whole",
+      "local"
+    ],
+    "version": "1.0.0",
+    "license": "MIT",
+    "citation": "SpaAnno contributors · SpaAnno, software v1.0.0 · Reproducibility archive DOI (reserved): 10.5281/zenodo.25403710",
+    "url": "https://github.com/GaoChuanjun-CompBio/SpaAnno",
+    "requires_zh": "参考细胞及类型、空间表达。切片训练需额外标注供体。表达恢复需坐标，局部恢复还需可见目标值和每点细胞数或每细胞均值。",
+    "requires_en": "Labelled cells and spatial expression. Transfer needs labelled training donors. Recovery needs coordinates. Local recovery also needs visible targets and cell counts per site or per-cell means.",
+    "note_zh": "默认单独运行。自动设备依次检查 CUDA、DirectML、CPU，按实际可用设备执行。",
+    "note_en": "Runs independently. Automatic device selection checks CUDA, DirectML, then CPU."
+  },
+  {
+    "id": "Cell2location",
+    "name": "Cell2location",
+    "tasks": [
+      "annotate"
+    ],
+    "version": "cell2location 0.1.5",
+    "license": "Apache-2.0",
+    "citation": "Kleshchevnikov et al. (2022) · doi:10.1038/s41587-021-01139-4",
+    "url": "https://pypi.org/project/cell2location/0.1.5/",
+    "requires_zh": "参考表达谱、空间原始计数与每点预期细胞数。需单独配置 cell2location 及其依赖。",
+    "requires_en": "Reference signatures, raw spatial counts and expected cells per location. Requires a cell2location environment.",
+    "note_zh": "按切片估计丰度并将后验 5% 分位数归一化。预期细胞数请按切片设定。最多训练 30,000 轮，记录稳态检查。",
+    "note_en": "Section-wise posterior 5th percentile abundances normalized to fractions. Set expected cells per spot for the assay. Up to 30,000 epochs with stability checks."
+  },
+  {
+    "id": "DestVI",
+    "name": "DestVI",
+    "tasks": [
+      "annotate"
+    ],
+    "version": "scvi-tools 1.4.0.post1",
+    "license": "BSD-3-Clause",
+    "citation": "Lopez et al. (2022) · doi:10.1038/s41587-022-01272-8",
+    "url": "https://pypi.org/project/scvi-tools/1.4.0.post1/",
+    "requires_zh": "带类型标签的参考细胞与目标点位原始计数。需独立的 scvi-tools 环境。",
+    "requires_en": "Labelled reference cells and raw counts at query sites. Requires scvi-tools.",
+    "note_zh": "先训练 CondSCVI 参考模型，再拟合 DestVI 空间模型。两阶段分别为 250 和 2,500 轮。",
+    "note_en": "Trains CondSCVI for 250 epochs and DestVI for 2,500 epochs."
+  },
+  {
+    "id": "RCTD",
+    "name": "RCTD",
+    "tasks": [
+      "annotate"
+    ],
+    "version": "spacexr 2.2.1",
+    "license": "GPL-3.0",
+    "citation": "Cable et al. (2022) · doi:10.1038/s41587-021-00830-w",
+    "url": "https://github.com/dmcable/spacexr",
+    "requires_zh": "带标签的参考细胞、目标原始计数和点位坐标。另需 Rscript 和 spacexr。",
+    "requires_en": "Labeled reference, raw query counts and coordinates. Requires Rscript and spacexr.",
+    "note_zh": "按切片使用 full 模式。只有覆盖全部点位时才加入图中，不对缺失点位补零。",
+    "note_en": "Full mode per section. Results enter maps only with full coverage. Missing spots are never zero-filled."
+  },
+  {
+    "id": "STdGCN",
+    "name": "STdGCN",
+    "tasks": [
+      "annotate"
+    ],
+    "version": "STdGCN v1.0.0 · sparse CPU adapter",
+    "license": "CC BY 4.0 · Yawei Li and Luo Lab at Northwestern University · Zenodo 12775443 · https://creativecommons.org/licenses/by/4.0/",
+    "citation": "Li & Luo (2024) · doi:10.1186/s13059-024-03353-0 · doi:10.5281/zenodo.12775443",
+    "url": "https://zenodo.org/records/12775443",
+    "requires_zh": "参考细胞及类型、目标计数和分切片坐标。需 PyTorch、Scanpy 及作者代码。",
+    "requires_en": "Labelled cells, query counts and coordinates by section. Requires PyTorch, Scanpy and upstream source.",
+    "note_zh": "采用作者存档。运行时改用稀疏图和分批生成伪点位，记录实际训练轮次与抽样核对。",
+    "note_en": "Author archive with runtime adaptations for sparse graphs and streamed pseudo-spots. Epoch count and sampling checks are logged."
+  },
+  {
+    "id": "Seurat",
+    "name": "Seurat",
+    "tasks": [
+      "annotate",
+      "whole"
+    ],
+    "version": "Seurat 5.4.0",
+    "license": "MIT + file LICENSE",
+    "citation": "Stuart et al. (2019) · doi:10.1016/j.cell.2019.05.031 · Hao et al. (2024) · doi:10.1038/s41587-023-01767-y",
+    "url": "https://github.com/satijalab/seurat/tree/v5.4.0",
+    "requires_zh": "参考与空间表达。注释需参考类型，整基因预测需参考中的目标表达。另装 R、Seurat、Matrix 和 jsonlite。",
+    "requires_en": "Reference and query expression. Reference labels for annotation, reference target expression for projection. Install R, Seurat, Matrix and jsonlite.",
+    "note_zh": "比例任务采用 CCA 锚点转移细胞标签。整基因任务用 PCA 投影锚点转移参考计数。",
+    "note_en": "CCA anchors transfer type labels. PCA projection anchors transfer raw reference counts for whole-gene prediction."
+  },
+  {
+    "id": "Tangram",
+    "name": "Tangram",
+    "tasks": [
+      "annotate",
+      "whole"
+    ],
+    "version": "tangram-sc 1.0.4",
+    "license": "BSD-3-Clause",
+    "citation": "Biancalani et al. (2021) · doi:10.1038/s41592-021-01264-7",
+    "url": "https://pypi.org/project/tangram-sc/1.0.4/",
+    "requires_zh": "参考与空间表达。注释需参考类型，整基因预测需参考目标表达。另装 tangram-sc 与 PyTorch。",
+    "requires_en": "Reference and query expression. Reference labels for annotation, reference target expression for projection. Requires tangram-sc and PyTorch.",
+    "note_zh": "细胞比例用类型聚类映射 1,000 轮。整基因预测在参考细胞不超过 4,000 时按细胞映射，否则按类型映射，均为 500 轮。",
+    "note_en": "Cluster mapping for 1,000 epochs in annotation. Whole-gene prediction uses cell mapping up to 4,000 reference cells, otherwise cluster mapping, for 500 epochs."
+  },
+  {
+    "id": "dtangle",
+    "name": "dtangle",
+    "tasks": [
+      "annotate"
+    ],
+    "version": "dtangle 2.0.10",
+    "license": "GPL-3.0",
+    "citation": "Hunt et al. (2019) · doi:10.1093/bioinformatics/bty926",
+    "url": "https://cran.r-project.org/web/packages/dtangle/index.html",
+    "requires_zh": "带类型标签的参考细胞与目标点位原始计数。需另装 R、Rscript 和 dtangle。",
+    "requires_en": "Labelled reference cells and raw counts at query sites. Install R, Rscript and dtangle separately.",
+    "note_zh": "参考细胞按类型汇总，每类至多 10 组。用 RNA-seq 模式和比值标志基因进行去卷积。",
+    "note_en": "Reference cells were pooled into up to ten groups per type. Deconvolution used RNA-seq mode and ratio markers."
+  },
+  {
+    "id": "NNLS",
+    "name": "NNLS",
+    "tasks": [
+      "annotate"
+    ],
+    "version": "SciPy · NNLS",
+    "license": "BSD-3-Clause (SciPy)",
+    "citation": "Virtanen et al. (2020) · doi:10.1038/s41592-019-0686-2",
+    "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.nnls.html",
+    "requires_zh": "带类型标签的参考细胞与目标点位原始计数。",
+    "requires_en": "Labelled reference cells and raw counts at query sites.",
+    "note_zh": "逐点非负最小二乘，拟合后归一至比例。成像基准使用原始均值谱，条码基准先对参考谱和查询计数归一化。",
+    "note_en": "Per-site nonnegative least squares, followed by normalization to fractions. Imaging used mean count profiles. Barcode inputs were normalized before fitting."
+  },
+  {
+    "id": "Ridge",
+    "name": "Ridge",
+    "tasks": [
+      "annotate"
+    ],
+    "version": "scikit-learn · CPU",
+    "license": "BSD-3-Clause (scikit-learn)",
+    "citation": "Pedregosa et al. (2011) · JMLR 12, 2825–2830",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.Ridge.html",
+    "requires_zh": "带类型标签的参考细胞与目标点位原始计数。",
+    "requires_en": "Labelled reference cells and raw counts at query sites.",
+    "note_zh": "由参考构建 2,048 个混合点，标准化特征后取惩罚 100，输出细胞比例。另有独立的网格与局部表达回归。",
+    "note_en": "Trained on 2,048 reference mixtures with standardized features and penalty 100 to estimate fractions. Grid and local regressions are separate tasks."
+  },
+  {
+    "id": "KNN15",
+    "name": "KNN15",
+    "tasks": [
+      "annotate"
+    ],
+    "version": "scikit-learn · CPU",
+    "license": "BSD-3-Clause (scikit-learn)",
+    "citation": "Pedregosa et al. (2011) · JMLR 12, 2825–2830",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsRegressor.html",
+    "requires_zh": "带类型标签的参考细胞与目标点位原始计数。",
+    "requires_en": "Labelled reference cells and raw counts at query sites.",
+    "note_zh": "以 2,048 个参考混合点为训练集，对 15 个余弦近邻的细胞比例等权平均。",
+    "note_en": "Averages fractions across 15 cosine neighbours with equal weights among 2,048 reference mixtures."
+  },
+  {
+    "id": "Grid_Ridge",
+    "name": "Grid Ridge",
+    "tasks": [
+      "transfer"
+    ],
+    "version": "Project implementation (NumPy / SciPy Cholesky) · CPU",
+    "license": "MIT (SpaAnno adapter) · BSD-3-Clause (NumPy, SciPy)",
+    "citation": "Harris et al. (2020) · doi:10.1038/s41586-020-2649-2 · Virtanen et al. (2020) · doi:10.1038/s41592-019-0686-2",
+    "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.linalg.cho_solve.html",
+    "requires_zh": "其他供体的标注训练网格与目标网格表达，坐标用于划分网格。",
+    "requires_en": "Labelled training grids from other donors and query grid expression. Coordinates define grids.",
+    "note_zh": "四种网格起点。仅在训练供体中按平均 TV 从 0.01、0.1、1、10 选择惩罚强度。",
+    "note_en": "Four grid origins. Mean TV on a held-out training donor selected a penalty from 0.01, 0.1, 1 and 10."
+  },
+  {
+    "id": "Grid_kNN",
+    "name": "Grid kNN",
+    "tasks": [
+      "transfer"
+    ],
+    "version": "Project implementation (NumPy / SciPy cdist) · CPU",
+    "license": "MIT (SpaAnno adapter) · BSD-3-Clause (NumPy, SciPy)",
+    "citation": "Harris et al. (2020) · doi:10.1038/s41586-020-2649-2 · Virtanen et al. (2020) · doi:10.1038/s41592-019-0686-2",
+    "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.distance.cdist.html",
+    "requires_zh": "其他供体的标注训练网格与目标网格表达，坐标用于划分网格。",
+    "requires_en": "Labelled training grids from other donors and query grid expression. Coordinates define grids.",
+    "note_zh": "四种网格起点。在训练供体内选择近邻数，候选为 5、15、45 和 135。",
+    "note_en": "Four grid origins. The neighbour count was selected from 5, 15, 45 and 135 using training donors only."
+  },
+  {
+    "id": "Grid_ExtraTrees",
+    "name": "Grid ExtraTrees",
+    "tasks": [
+      "transfer"
+    ],
+    "version": "scikit-learn · CPU",
+    "license": "BSD-3-Clause (scikit-learn)",
+    "citation": "Geurts et al. (2006) · doi:10.1007/s10994-006-6226-1",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.ExtraTreesRegressor.html",
+    "requires_zh": "其他供体的标注训练网格与目标网格表达，坐标用于划分网格。",
+    "requires_en": "Labelled training grids from other donors and query grid expression. Coordinates define grids.",
+    "note_zh": "四种网格起点。64 棵极端随机树，叶节点最小样本数在训练供体中选 3 或 12。",
+    "note_en": "Four grid origins and 64 extremely randomized trees. Training donors determined the minimum leaf size of 3 or 12."
+  },
+  {
+    "id": "SpaGE",
+    "name": "SpaGE",
+    "tasks": [
+      "whole"
+    ],
+    "version": "SpaGE · pinned source hashes",
+    "license": "MIT (SpaGE)",
+    "citation": "Abdelaal et al. (2020) · doi:10.1093/nar/gkaa740",
+    "url": "https://github.com/tabdelaal/SpaGE",
+    "requires_zh": "参考同时测得拟合基因和目标基因，空间数据仅提供拟合基因。需单独获取 SpaGE 源码。",
+    "requires_en": "Reference measurements of both fit and target genes. Only fit genes from the query. Requires the SpaGE source.",
+    "note_zh": "与 SpaAnno 采用同一参考子集和非目标基因面板。保留原始 logCPM 预测和同权重的参考计数投影，图中使用后者。",
+    "note_en": "Same reference subset and non-target features. Native logCPM estimates and the matched count projection are saved. Maps use the count projection."
+  },
+  {
+    "id": "SpaGE_SPRITE",
+    "name": "SpaGE + SPRITE",
+    "tasks": [
+      "whole"
+    ],
+    "version": "SPRITE af5375a37d2d",
+    "license": "MIT (SPRITE, SpaGE)",
+    "citation": "Sun et al. (2024) · doi:10.1093/bioinformatics/btae253 · Abdelaal et al. (2020) · doi:10.1093/nar/gkaa740",
+    "url": "https://github.com/sunericd/SPRITE",
+    "requires_zh": "参考同时测得拟合基因和目标基因，空间数据仅提供拟合基因。另需空间坐标及 SPRITE 源码。",
+    "requires_en": "Reference measurements of both fit and target genes. Only fit genes from the query. Requires coordinates and SPRITE source.",
+    "note_zh": "用同一拟合面板重新估计 SpaGE 投影，在拟合基因内估计置信度，然后用 SPRITE 增强。",
+    "note_en": "Recomputes the SpaGE projection, estimates confidence on fit genes and applies SPRITE."
+  },
+  {
+    "id": "ENVI",
+    "name": "ENVI",
+    "tasks": [
+      "whole"
+    ],
+    "version": "ENVI 138464fa177f",
+    "license": "MIT (ENVI)",
+    "citation": "Haviv et al. (2025) · doi:10.1038/s41587-024-02193-4",
+    "url": "https://github.com/dpeerlab/ENVI",
+    "requires_zh": "参考同时测得拟合基因和目标基因，空间数据仅提供拟合基因。另需坐标与 ENVI 的 JAX 环境。",
+    "requires_en": "Reference measurements of both fit and target genes. Only fit genes from the query. Requires spatial coordinates and the ENVI JAX environment.",
+    "note_zh": "每片训练 16,000 步，至多使用 64 个协方差基因。首次加载和编译可能需要较长时间。",
+    "note_en": "16,000 training steps per section with up to 64 covariance genes. Initial compilation can take time."
+  },
+  {
+    "id": "SpaIM",
+    "name": "SpaIM",
+    "tasks": [
+      "whole"
+    ],
+    "version": "SpaIM_Code.zip · CPU adapter",
+    "license": "CC BY 4.0 · Bo Li · Zenodo 16684835 · SpaIM_Code.zip · https://creativecommons.org/licenses/by/4.0/",
+    "citation": "Li et al. (2025) · doi:10.1038/s41467-025-63185-9 · doi:10.5281/zenodo.16684835",
+    "url": "https://zenodo.org/records/16684835",
+    "requires_zh": "参考需包含拟合基因及目标基因。另需指定的作者存档和 PyTorch，可在 CPU 上计算。",
+    "requires_en": "Reference contains both fit and target genes. Requires the author archive and PyTorch. Runs on CPU.",
+    "note_zh": "复用作者网络，训练环节适配 CPU。只用拟合基因聚类，按参考基因均值换算图中的表达尺度，同时保留原生输出。",
+    "note_en": "The published network runs through a CPU training adapter. Clustering uses fit genes only. Maps use reference-mean scaling. Native outputs are retained."
+  },
+  {
+    "id": "SpatialKNN",
+    "name": "Spatial kNN",
+    "tasks": [
+      "local"
+    ],
+    "version": "SciPy · CPU",
+    "license": "BSD-3-Clause (SciPy)",
+    "citation": "Virtanen et al. (2020) · doi:10.1038/s41592-019-0686-2",
+    "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.distance.cdist.html",
+    "requires_zh": "与 SpaAnno 共用切片、点位及遮蔽折。此对照只用切片内可见信息。",
+    "requires_en": "Matched section, spots and held-out folds. The control uses visible information from this section only.",
+    "note_zh": "按距离倒数加权至多 5 个可见近邻，按切片分别计算。",
+    "note_en": "Uses inverse-distance weighting of up to five visible neighbours within each section."
+  },
+  {
+    "id": "ExpressionKNN",
+    "name": "Expression kNN",
+    "tasks": [
+      "local"
+    ],
+    "version": "scikit-learn · CPU",
+    "license": "BSD-3-Clause (scikit-learn)",
+    "citation": "Pedregosa et al. (2011) · JMLR 12, 2825–2830",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.NearestNeighbors.html",
+    "requires_zh": "与 SpaAnno 共用切片、点位及遮蔽折。此对照只用切片内可见信息。",
+    "requires_en": "Matched section, spots and held-out folds. The control uses visible information from this section only.",
+    "note_zh": "至多 30 个主成分和 15 个余弦近邻。按非负相似度加权，无正权重时等权。",
+    "note_en": "Uses up to 30 principal components and 15 cosine neighbours. Weights are nonnegative similarities, with uniform weights when all vanish."
+  },
+  {
+    "id": "LocalRidge",
+    "name": "Ridge (local)",
+    "tasks": [
+      "local"
+    ],
+    "version": "scikit-learn · CPU",
+    "license": "BSD-3-Clause (scikit-learn)",
+    "citation": "Pedregosa et al. (2011) · JMLR 12, 2825–2830",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.Ridge.html",
+    "requires_zh": "与 SpaAnno 共用切片、点位及遮蔽折。此对照只用切片内可见信息。",
+    "requires_en": "Matched section, spots and held-out folds. The control uses visible information from this section only.",
+    "note_zh": "仅用可见点拟合标准化表达特征与目标值的关系。固定惩罚 100。",
+    "note_en": "Uses visible sites to regress target values on standardized expression features. Fixed penalty 100."
+  },
+  {
+    "id": "TunedRidge",
+    "name": "Ridge tuned",
+    "tasks": [
+      "local"
+    ],
+    "version": "scikit-learn · CPU",
+    "license": "BSD-3-Clause (scikit-learn)",
+    "citation": "Pedregosa et al. (2011) · JMLR 12, 2825–2830",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.Ridge.html",
+    "requires_zh": "与 SpaAnno 共用切片、点位及遮蔽折。此对照只用切片内可见信息。",
+    "requires_en": "Matched section, spots and held-out folds. The control uses visible information from this section only.",
+    "note_zh": "在可见点中留出验证，从 1、10、100、1,000、10,000 选择惩罚。可见点少于 10 个时固定用 100。",
+    "note_en": "Uses an inner split of visible sites to choose a penalty of 1, 10, 100, 1,000 or 10,000. Fewer than ten visible sites use 100."
+  }
+]

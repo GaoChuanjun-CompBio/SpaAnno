@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "SpaAnno"
+version = "1.0.0"
+description = "Reference-guided spatial gene expression reconstruction and cell-type composition estimation."
+readme = "PACKAGE.md"
+authors = [{name = "SpaAnno contributors"}]
+keywords = ["spatial-transcriptomics", "single-cell", "deconvolution", "gene-expression", "bioinformatics"]
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = [
+    "anndata>=0.11,<0.13",
+    "h5py>=3.10,<4",
+    "numpy>=1.26,<3",
+    "pandas>=2.2,<3",
+    "scanpy>=1.10,<1.13",
+    "scipy>=1.12,<2",
+    "scikit-learn>=1.4,<2",
+    "threadpoolctl>=3.3,<4",
+    "torch>=2.2,<3",
+]
+
+[project.optional-dependencies]
+directml = [
+    "onnx>=1.16,<2; sys_platform == 'win32'",
+    "onnxruntime-directml>=1.20,<2; sys_platform == 'win32'",
+]
+
+[project.urls]
+Homepage = "https://github.com/GaoChuanjun-CompBio/SpaAnno"
+Repository = "https://github.com/GaoChuanjun-CompBio/SpaAnno"
+
+Issues = "https://github.com/GaoChuanjun-CompBio/SpaAnno/issues"
+"Reproducibility archive" = "https://doi.org/10.5281/zenodo.25403710"
+
+[project.scripts]
+spaanno = "spaanno_refine.cli:entry"
+spaanno-refine = "spaanno_refine.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["spaanno*"]

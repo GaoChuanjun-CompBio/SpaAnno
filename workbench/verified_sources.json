@@ -1,0 +1,51 @@
+{
+  "SpaIM": {
+    "src": "SpaIM_Code.zip",
+    "sha256": "1299e2e3a044d8a1978dfaebfc2bccb90c2a49201ed440ad3718e3979eba3b2d",
+    "files": {
+      "src/dataset.py": "e372bf9774b5b3611e7493ec53a0eab5e7bdb5b1d9f08dec9be1032a12f8ca71",
+      "src/main.py": "17a662aa19e001958bcc3655c4cbdf4450ff66f37ed5ebbb21ea294a1766e162",
+      "src/model.py": "7b0180d0b8e22c9b66e3d6f69cd078873723a6b7c5ab26ac123596982a53451b",
+      "src/options.py": "2ce6f9f72ce9bb23d4d8e62565e55ece909b5ba41da4f98a231122412c28b117",
+      "src/utils.py": "50ceaf3fda6db6bd4db94f20568f4365c1ce5e5984a46a50df45de2cf2a81122",
+      "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "STdGCN": {
+    "src": "stdgcn-v1.0.0.zip",
+    "sha256": "8b4a30d43b7cb653ea269f0371ad50222cc9065a4c21c07075087d7b08dd20d0",
+    "files": {
+      "STdGCN/GCN.py": "b1488380814206a0839b8ae19c9cfa0ee43e01c7fcf1d7d4d2c8e69f4732a931",
+      "STdGCN/STdGCN.py": "98d3324a9afc0251f3cbe509be2650e2d076afe082b55c460fa1abf040951e3e",
+      "STdGCN/__init__.py": "3d37402517fdf63124594e13fad61fa44ef4f8bfc8a41d491fbca1492854f433",
+      "STdGCN/_version.py": "2251cd7c55cf13a094c12f6428fbfd6910dd4f5325186eaf87f8b566ceb5c45a",
+      "STdGCN/adjacency_matrix.py": "7850e71938e8c1e06d9c293f84c1fb75e7712ef68bf74fc251a9d939694cca02",
+      "STdGCN/autoencoder.py": "9711a0d172cbc18ffb80f9401c74eac024b9bb013c09c9b03a5be10e7e1ff99b",
+      "STdGCN/utils.py": "f31e5cf665465fa8b3303d425b2e3c79dd8280cfd924a285b8e39a474bd2cf2c",
+      "STdGCN/visualization.py": "abe0ccdb0a5dddabe21934e18a204bc12fdfc7b557524edcf69df2fa51800f92"
+    }
+  },
+  "ENVI": {
+    "src": "ENVI.zip",
+    "sha256": "1d8282e40a1c82d9e9bde06c672ad7107653e96274f8ca02400a932b7e68c116",
+    "files": {
+      "scenvi/__init__.py": "2da3f9fa6b90faf36e1346a23cf4fcf62b763fd3a4fd392ab019248eb02474d6",
+      "scenvi/_dists.py": "6918816a353bab083fc2ce83e8bb1bd67d20f52f9326c24a1bbb5d4fb2732e9e",
+      "scenvi/_envi.py": "42dfa8d1ee067ec594dabc41419f6071ffa474dc52a9877fd58d5d26aa2b1b80",
+      "scenvi/_nn.py": "42eab2ac8909b74537e6d690b4271a02666eebab6b59d9a41a4ec7978e78b8e8",
+      "scenvi/utils.py": "c4390fa967354c43bc75ff7ba917c5f1a782dc38375e527d6d7a5e969cba7a0d"
+    }
+  },
+  "SPRITE": {
+    "src": "SPRITE.zip",
+    "sha256": "74670f5704057f4e1f627118912a5bc9e4b8af99dae896219a5bd6ef79fec826",
+    "files": {
+      "sprite/SpaGE/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sprite/SpaGE/dimensionality_reduction.py": "47f5bb301685005d3854807f0cfc8a696c2988a8fdaebf75a97988bd60fe0e1c",
+      "sprite/SpaGE/main.py": "39dbc79ecb8e62332f3029f464c979be8d0c1f9fd983fbe16988d9a845a87018",
+      "sprite/SpaGE/principal_vectors.py": "b7999b8f6c633db3725e92ffc2cb05dcd93027ebb9d907309b9a767743a4c145",
+      "sprite/__init__.py": "2688128d00d16a9c6b175a32d4ed386ff1ed479f8cb82225478a2c4b1d4ab82c",
+      "sprite/sprite.py": "7f26105faf821f8cb890d57455daf14d9d2532ed0e71132e0b9ccd9115c81e24"
+    }
+  }
+}
