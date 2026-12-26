@@ -10,7 +10,7 @@
     ],
     "version": "1.0.0",
     "license": "MIT",
-    "citation": "SpaAnno contributors · SpaAnno, software v1.0.0 · Reproducibility archive DOI (reserved): 10.5281/zenodo.25403710",
+    "citation": "SpaAnno contributors · SpaAnno, software v1.0.0 · Reproducibility archive DOI: 10.5281/zenodo.25645708",
     "url": "https://github.com/GaoChuanjun-CompBio/SpaAnno",
     "requires_zh": "参考细胞及类型、空间表达。切片训练需额外标注供体。表达恢复需坐标，局部恢复还需可见目标值和每点细胞数或每细胞均值。",
     "requires_en": "Labelled cells and spatial expression. Transfer needs labelled training donors. Recovery needs coordinates. Local recovery also needs visible targets and cell counts per site or per-cell means.",

@@ -16,4 +16,4 @@ spaanno refine --input example_input --out-dir example_result
 
 Open `example_result/comparison.svg` to see the maps. The full source repository includes a local browser workbench, examples and tests.
 
-[Documentation and source](https://github.com/GaoChuanjun-CompBio/SpaAnno) · [Reproducibility archive](https://doi.org/10.5281/zenodo.25403710)
+[Documentation and source](https://github.com/GaoChuanjun-CompBio/SpaAnno) · [Reproducibility archive](https://doi.org/10.5281/zenodo.25645708)

@@ -35,7 +35,7 @@ Homepage = "https://github.com/GaoChuanjun-CompBio/SpaAnno"
 Repository = "https://github.com/GaoChuanjun-CompBio/SpaAnno"
 
 Issues = "https://github.com/GaoChuanjun-CompBio/SpaAnno/issues"
-"Reproducibility archive" = "https://doi.org/10.5281/zenodo.25403710"
+"Reproducibility archive" = "https://doi.org/10.5281/zenodo.25645708"
 
 [project.scripts]
 spaanno = "spaanno_refine.cli:entry"

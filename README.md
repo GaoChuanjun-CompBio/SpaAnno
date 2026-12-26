@@ -1,6 +1,6 @@
 ![SpaAnno • spatial transcriptomics • predicted dominant cell types in a synthetic cortex](docs/assets/spaanno.png)
 
-<p align="center"><strong>English</strong> &nbsp;·&nbsp; <a href="README_CN.md">简体中文</a> &nbsp;&nbsp; | &nbsp;&nbsp; <a href="WORKBENCH.md">Workbench</a> &nbsp;·&nbsp; <a href="CLI.md">Command line</a> &nbsp;·&nbsp; <a href="PYTHON.md">Python tutorial</a> &nbsp;·&nbsp; <a href="METHODS.md">Methods</a> &nbsp;·&nbsp; <a href="https://doi.org/10.5281/zenodo.25403710">Data &amp; code</a></p>
+<p align="center"><strong>English</strong> &nbsp;·&nbsp; <a href="README_CN.md">简体中文</a> &nbsp;&nbsp; | &nbsp;&nbsp; <a href="WORKBENCH.md">Workbench</a> &nbsp;·&nbsp; <a href="CLI.md">Command line</a> &nbsp;·&nbsp; <a href="PYTHON.md">Python tutorial</a> &nbsp;·&nbsp; <a href="METHODS.md">Methods</a> &nbsp;·&nbsp; <a href="https://doi.org/10.5281/zenodo.25645708">Data &amp; code</a></p>
 
 # SpaAnno
 
@@ -111,9 +111,9 @@ Read `demo/annotation/fractions.csv` for spot-by-type proportions and `demo/enha
 |:--|:--|
 | [Methods](METHODS.md) | Graph weighting, residual correction, and cell-type deconvolution |
 | [Examples](examples/) &nbsp;·&nbsp; [Tests](tests/) | Synthetic inputs, output checks, and device diagnostics |
-| [Zenodo reproducibility archive](https://doi.org/10.5281/zenodo.25403710) | Source data, figure scripts, benchmark protocols, and software snapshots |
+| [Zenodo reproducibility archive](https://doi.org/10.5281/zenodo.25645708) | Source data, figure scripts, benchmark protocols, and software snapshots |
 | [Troubleshooting](SETUP.md#troubleshooting) &nbsp;·&nbsp; [Contributing](CONTRIBUTING.md) | Setup help and reproducible issue reports |
 
-For software use, cite **SpaAnno contributors. SpaAnno, version 1.0.0** ([repository](https://github.com/GaoChuanjun-CompBio/SpaAnno), [CITATION.cff](CITATION.cff)). For analyses that use the archived tables or workflows, also cite the [reproducibility archive](https://doi.org/10.5281/zenodo.25403710).
+For software use, cite **SpaAnno contributors. SpaAnno, version 1.0.0** ([repository](https://github.com/GaoChuanjun-CompBio/SpaAnno), [CITATION.cff](CITATION.cff)). For analyses that use the archived tables or workflows, also cite the [reproducibility archive](https://doi.org/10.5281/zenodo.25645708).
 
 SpaAnno is distributed under the [MIT license](LICENSE). Optional comparators and third-party datasets retain their own licenses and citation requirements.
