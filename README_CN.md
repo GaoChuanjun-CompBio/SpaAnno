@@ -1,6 +1,6 @@
 ![SpaAnno 空间转录组分析 · 合成皮层示例按预测占比最高的细胞类型着色](docs/assets/spaanno_cn.png)
 
-<p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <strong>简体中文</strong> &nbsp;&nbsp; | &nbsp;&nbsp; <a href="WORKBENCH_CN.md">图形工作台</a> &nbsp;·&nbsp; <a href="CLI_CN.md">命令行</a> &nbsp;·&nbsp; <a href="PYTHON_CN.md">Python 教程</a> &nbsp;·&nbsp; <a href="METHODS_CN.md">算法原理</a> &nbsp;·&nbsp; <a href="https://doi.org/10.5281/zenodo.25645708">数据与代码</a></p>
+<p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <strong>简体中文</strong> &nbsp;&nbsp; | &nbsp;&nbsp; <a href="WORKBENCH_CN.md">图形工作台</a> &nbsp;·&nbsp; <a href="CLI_CN.md">命令行</a> &nbsp;·&nbsp; <a href="PYTHON_CN.md">Python 教程</a> &nbsp;·&nbsp; <a href="METHODS_CN.md">算法原理</a> &nbsp;·&nbsp; <a href="https://doi.org/10.5281/zenodo.25646932">数据与代码</a></p>
 
 # SpaAnno
 
@@ -111,9 +111,9 @@ python examples/check_demo.py --data-dir demo --fractions demo/annotation/fracti
 |:--|:--|
 | [算法原理](METHODS_CN.md) | 双图定权、残差校正和细胞类型去卷积 |
 | [示例](examples/) &nbsp;·&nbsp; [测试](tests/) | 生成合成数据、检查输出、诊断设备 |
-| [Zenodo 论文复现归档](https://doi.org/10.5281/zenodo.25645708) | 图表底表、重绘脚本、基准评测方案及软件快照 |
+| [Zenodo 论文复现归档](https://doi.org/10.5281/zenodo.25646932) | 图表底表、重绘脚本、基准评测方案及软件快照 |
 | [常见问题](SETUP_CN.md#troubleshooting) &nbsp;·&nbsp; [参与贡献](CONTRIBUTING_CN.md) | 安装排错与问题反馈 |
 
-使用软件时请引用 **SpaAnno contributors. SpaAnno, version 1.0.0**（[代码仓库](https://github.com/GaoChuanjun-CompBio/SpaAnno)、[CITATION.cff](CITATION.cff)）。使用论文底表或复现流程时，请同时引用 [Zenodo 复现归档](https://doi.org/10.5281/zenodo.25645708)。
+使用软件时请引用 **SpaAnno contributors. SpaAnno, version 1.0.0**（[代码仓库](https://github.com/GaoChuanjun-CompBio/SpaAnno)、[CITATION.cff](CITATION.cff)）。使用论文底表或复现流程时，请同时引用 [Zenodo 复现归档](https://doi.org/10.5281/zenodo.25646932)。
 
 SpaAnno 采用 [MIT 许可](LICENSE)。可选的对照算法和第三方数据沿用各自的许可与引用要求。

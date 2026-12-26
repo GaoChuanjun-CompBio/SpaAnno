@@ -40,4 +40,4 @@ Choose **Refine maps** and run the example. To work with your own predictions, f
 
 ![Local correction in the browser](images/correction.png)
 
-[Import checks](IMPORT_CHECKS.md) · [GitHub](https://github.com/GaoChuanjun-CompBio/SpaAnno) · [Zenodo](https://doi.org/10.5281/zenodo.25645708) · [MIT license](LICENSE)
+[Import checks](IMPORT_CHECKS.md) · [GitHub](https://github.com/GaoChuanjun-CompBio/SpaAnno) · [Zenodo](https://doi.org/10.5281/zenodo.25646932) · [MIT license](LICENSE)

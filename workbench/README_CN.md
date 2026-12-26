@@ -40,4 +40,4 @@ python3.12 -m venv .venv
 
 ![浏览器中的局部残差校正](images/correction_cn.png)
 
-[导入验证](IMPORT_CHECKS_CN.md) · [GitHub](https://github.com/GaoChuanjun-CompBio/SpaAnno) · [Zenodo](https://doi.org/10.5281/zenodo.25645708) · [MIT 许可](LICENSE)
+[导入验证](IMPORT_CHECKS_CN.md) · [GitHub](https://github.com/GaoChuanjun-CompBio/SpaAnno) · [Zenodo](https://doi.org/10.5281/zenodo.25646932) · [MIT 许可](LICENSE)
